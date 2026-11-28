@@ -291,9 +291,9 @@
   "title": "تاريخ الشعر الإنجليزي",
   "parts": [
    {
-    "file": "course-history-part-1.mp3",
-    "bytes": 71322862,
-    "secs": 12317,
+    "file": "course-history.mp3",
+    "bytes": 93190254,
+    "secs": 16072,
     "lessons": [
      [
       "history-1",
@@ -366,14 +366,7 @@
      [
       "history-18",
       "سونيتات الإليزابيثيين: إزاي الحب بقى موضة، وإزاي الموضة بقت فن"
-     ]
-    ]
-   },
-   {
-    "file": "course-history-part-2.mp3",
-    "bytes": 21867910,
-    "secs": 3755,
-    "lessons": [
+     ],
      [
       "history-19",
       "سونيتات Shakespeare: ١٥٤ سونيت، وشاب وسيم، وست غامضة، وإهداء محدش فهمه لحد دلوقتي"
